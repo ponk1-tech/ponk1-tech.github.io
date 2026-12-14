@@ -9,7 +9,7 @@ export default function AppGrid({ apps }: AppGridProps) {
   if (apps.length === 0) {
     return (
       <div className="no-apps">
-        <p>現在公開中のアプリはありません。</p>
+        <p>このサイトでのアプリ紹介は終了しました。</p>
       </div>
     );
   }

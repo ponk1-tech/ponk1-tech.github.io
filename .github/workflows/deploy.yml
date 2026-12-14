@@ -1,9 +1,6 @@
 name: Deploy to GitHub Pages
 
 on:
-  schedule:
-    # 毎日 UTC 0:00（日本時間 9:00）に実行
-    - cron: "0 0 * * *"
   push:
     branches:
       - main
